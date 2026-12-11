@@ -1,45 +1,54 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:21:02.146Z",
+  "updatedAt": "2026-12-11T21:04:35.586Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-10T11:08:33.365Z",
-    "lastSuccessAt": "2026-12-10T11:08:33.365Z",
+    "lastCheckedAt": "2026-12-11T21:04:34.698Z",
+    "lastSuccessAt": "2026-12-11T21:04:34.698Z",
     "lastRunStatus": "failed-1"
   },
   "latestObservedPost": {
-    "id": "2130890565025968208",
-    "text": "@utsav_sha @OpenAI Welcome!!",
-    "url": "https://x.com/thsottiaux/status/2130890565025968208",
-    "postCreatedAt": "2026-12-10T05:01:15.000Z"
+    "id": "2131494304573215049",
+    "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+    "url": "https://x.com/thsottiaux/status/2131494304573215049",
+    "postCreatedAt": "2026-12-11T21:00:18.000Z"
   },
   "latest": {
     "reset": {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "postCreatedAt": "2026-12-03T07:47:17.000Z",
-      "detectedAt": "2026-12-03T17:40:00.882Z",
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-11T21:04:34.698Z",
       "events": [
         {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
           "time": {
-            "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
           }
         }
       ],
-      "deliveryChannels": [
-        "dingtalk"
-      ],
+      "deliveryChannels": [],
       "origin": "live"
     },
     "bankCredit": {
@@ -71,6 +80,41 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-11T21:04:34.698Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
