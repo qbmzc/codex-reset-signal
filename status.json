@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T16:34:49.712Z",
+  "updatedAt": "2026-12-14T06:43:16.021Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T16:34:47.908Z",
-    "lastSuccessAt": "2026-12-13T16:34:47.908Z",
+    "lastCheckedAt": "2026-12-14T06:43:14.582Z",
+    "lastSuccessAt": "2026-12-14T06:43:14.582Z",
     "lastRunStatus": "failed-2"
   },
   "latestObservedPost": {
-    "id": "2131982894872789205",
-    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
-    "url": "https://x.com/thsottiaux/status/2131982894872789205",
-    "postCreatedAt": "2026-12-13T05:21:47.000Z"
+    "id": "2132339597275463889",
+    "text": "Will select randomly from DMs over next hour.",
+    "url": "https://x.com/thsottiaux/status/2132339597275463889",
+    "postCreatedAt": "2026-12-14T04:59:11.000Z"
   },
   "latest": {
     "reset": {
