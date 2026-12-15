@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:46:28.287Z",
+  "updatedAt": "2026-12-15T22:12:24.561Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-15T02:46:27.064Z",
-    "lastSuccessAt": "2026-12-15T02:46:27.064Z",
+    "lastCheckedAt": "2026-12-15T22:12:23.312Z",
+    "lastSuccessAt": "2026-12-15T22:12:23.312Z",
     "lastRunStatus": "failed-2"
   },
   "latestObservedPost": {
-    "id": "2132596901283504283",
-    "text": "@signulll Fixed today with chat &amp; work merging",
-    "url": "https://x.com/thsottiaux/status/2132596901283504283",
-    "postCreatedAt": "2026-12-14T22:01:37.000Z"
+    "id": "2132943667291984182",
+    "text": "@mert_gulsun Cool setup",
+    "url": "https://x.com/thsottiaux/status/2132943667291984182",
+    "postCreatedAt": "2026-12-15T20:59:33.000Z"
   },
   "latest": {
     "reset": {
