@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:59:26.296Z",
+  "updatedAt": "2026-12-17T22:40:56.192Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T18:59:24.188Z",
-    "lastSuccessAt": "2026-12-17T18:59:24.188Z",
+    "lastCheckedAt": "2026-12-17T22:40:54.834Z",
+    "lastSuccessAt": "2026-12-17T22:40:54.834Z",
     "lastRunStatus": "failed-2"
   },
   "latestObservedPost": {
-    "id": "2133473420990136781",
-    "text": "@bcherny Maybe we should all take 2 months off",
-    "url": "https://x.com/thsottiaux/status/2133473420990136781",
-    "postCreatedAt": "2026-12-17T08:04:36.000Z"
+    "id": "2133642033437065443",
+    "text": "Send this to your admin",
+    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "postCreatedAt": "2026-12-17T19:14:36.000Z"
   },
   "latest": {
     "reset": {
