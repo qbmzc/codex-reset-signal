@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:59:03.818Z",
+  "updatedAt": "2026-12-21T20:04:38.676Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T03:26:23.752Z",
-    "lastSuccessAt": "2026-12-21T03:26:23.752Z",
-    "lastRunStatus": "failed-4"
+    "lastCheckedAt": "2026-12-21T20:04:36.279Z",
+    "lastSuccessAt": "2026-12-21T20:04:36.279Z",
+    "lastRunStatus": "failed-3"
   },
   "latestObservedPost": {
-    "id": "2134458442261926340",
-    "text": "@chrisalbon 🤐",
-    "url": "https://x.com/thsottiaux/status/2134458442261926340",
-    "postCreatedAt": "2026-12-20T01:18:43.000Z"
+    "id": "2135089206490013913",
+    "text": "Codex app was Feb 2 this year?! @ajambrosino",
+    "url": "https://x.com/thsottiaux/status/2135089206490013913",
+    "postCreatedAt": "2026-12-21T19:05:09.000Z"
   },
   "latest": {
     "reset": {
