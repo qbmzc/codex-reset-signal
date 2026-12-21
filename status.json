@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:26:25.642Z",
+  "updatedAt": "2026-12-21T10:59:03.818Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
     "lastCheckedAt": "2026-12-21T03:26:23.752Z",
     "lastSuccessAt": "2026-12-21T03:26:23.752Z",
-    "lastRunStatus": "failed-3"
+    "lastRunStatus": "failed-4"
   },
   "latestObservedPost": {
     "id": "2134458442261926340",
