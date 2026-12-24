@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:42:16.077Z",
+  "updatedAt": "2026-12-24T00:50:28.826Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-22T21:25:52.273Z",
-    "lastSuccessAt": "2026-12-22T21:25:52.273Z",
+    "lastCheckedAt": "2026-12-24T00:50:25.913Z",
+    "lastSuccessAt": "2026-12-24T00:50:25.913Z",
     "lastRunStatus": "failed-4"
   },
   "latestObservedPost": {
-    "id": "2135459661264621631",
-    "text": "@TimJayas You're special too",
-    "url": "https://x.com/thsottiaux/status/2135459661264621631",
-    "postCreatedAt": "2026-12-22T19:37:12.000Z"
+    "id": "2135894450614550969",
+    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+    "url": "https://x.com/thsottiaux/status/2135894450614550969",
+    "postCreatedAt": "2026-12-24T00:24:54.000Z"
   },
   "latest": {
     "reset": {
@@ -69,6 +69,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "postCreatedAt": "2026-12-24T00:24:54.000Z",
+      "detectedAt": "2026-12-24T00:50:25.913Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
